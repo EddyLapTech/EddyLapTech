@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Edidiong Edet!
 
-### 🚀 Welcome to EddyLab
+### 🚀 Welcome to EddyLabTech
 
 **Building | Learning | Innovating**
 
